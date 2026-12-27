@@ -6,6 +6,7 @@ Issues, documents, mail, calendars, chat and tasks.
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) | Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. | npm `agentschat-mcp` |  | `io.github.swswordholy-tech/agentschat-mcp` | unchecked |
 | [Airtable](https://github.com/domdomegg/airtable-mcp-server) | Reads and writes Airtable bases, tables and records. | npm `airtable-mcp-server` | MIT | `io.github.domdomegg/airtable-mcp-server` | ok |
 | [Atlassian](https://github.com/sooperset/mcp-atlassian) | Jira and Confluence, on Cloud and on your own server. | PyPI `mcp-atlassian` | MIT |  | ok |
 | [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp) | Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat. | PyPI `workspace-mcp` | MIT | `io.github.taylorwilsdon/workspace-mcp` | ok |

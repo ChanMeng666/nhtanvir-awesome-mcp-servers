@@ -4,10 +4,12 @@
 
 The registry at `registry.modelcontextprotocol.io` is run by the Model Context Protocol project. A name there is tied to a GitHub account or a domain, and an npm or PyPI package must carry the same name, so a record shows who published the server. It is not a review of the code. The registry is still a preview.
 
-## In the registry (55)
+## In the registry (57)
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) | Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. | npm `agentschat-mcp` |  | `io.github.swswordholy-tech/agentschat-mcp` | unchecked |
+| [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. | Install from source |  | `com.aikstockdata/mcp` | unchecked |
 | [Airtable](https://github.com/domdomegg/airtable-mcp-server) | Reads and writes Airtable bases, tables and records. | npm `airtable-mcp-server` | MIT | `io.github.domdomegg/airtable-mcp-server` | ok |
 | [AntV Chart](https://github.com/antvis/mcp-server-chart) | Draws more than 25 chart types with AntV. | npm `@antv/mcp-server-chart` | MIT | `io.github.antvis/mcp-server-chart` | ok |
 | [Apify](https://github.com/apify/apify-mcp-server) | Runs web scrapers from the Apify Store and returns their data. | npm `@apify/actors-mcp-server` | MIT | `com.apify/apify-mcp-server` | ok |
