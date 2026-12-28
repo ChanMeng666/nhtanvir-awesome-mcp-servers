@@ -8,8 +8,8 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
-| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) | Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. | npm `agentschat-mcp` |  | `io.github.swswordholy-tech/agentschat-mcp` | unchecked |
-| [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. | Install from source |  | `com.aikstockdata/mcp` | unchecked |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) | Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. | npm `agentschat-mcp` | Apache-2.0 | `io.github.swswordholy-tech/agentschat-mcp` | ok |
+| [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) | Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. | Install from source | MIT | `com.aikstockdata/mcp` | ok |
 | [Airtable](https://github.com/domdomegg/airtable-mcp-server) | Reads and writes Airtable bases, tables and records. | npm `airtable-mcp-server` | MIT | `io.github.domdomegg/airtable-mcp-server` | ok |
 | [AntV Chart](https://github.com/antvis/mcp-server-chart) | Draws more than 25 chart types with AntV. | npm `@antv/mcp-server-chart` | MIT | `io.github.antvis/mcp-server-chart` | ok |
 | [Apify](https://github.com/apify/apify-mcp-server) | Runs web scrapers from the Apify Store and returns their data. | npm `@apify/actors-mcp-server` | MIT | `com.apify/apify-mcp-server` | ok |
@@ -40,7 +40,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [InfluxDB 3](https://github.com/influxdata/influxdb3_mcp_server) | Queries, writes and manages InfluxDB 3 databases. | npm `@influxdata/influxdb3-mcp-server` | custom license | `io.github.influxdata/influxdb3-mcp-server` | ok |
 | [Kubernetes and OpenShift](https://github.com/containers/kubernetes-mcp-server) | Talks to the cluster API directly, without kubectl, for Kubernetes and OpenShift. | npm `kubernetes-mcp-server` | Apache-2.0 | `io.github.containers/kubernetes-mcp-server` | ok |
 | [Last9](https://github.com/last9/last9-mcp-server) | Logs, metrics, traces and alerts from Last9. | npm `@last9/mcp-server` | Apache-2.0 | `io.github.last9/last9-mcp-server` | ok |
-| [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) | Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. | npm `@mambalabsdev/mcp-gtm-suite` |  | `com.mambabuilt/mcp-gtm-suite` | unchecked |
+| [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) | Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. | npm `@mambalabsdev/mcp-gtm-suite` | MIT | `com.mambabuilt/mcp-gtm-suite` | ok |
 | [Mapbox](https://github.com/mapbox/mcp-server) | Geocoding, place search, directions and travel-time areas from Mapbox. | npm `@mapbox/mcp-server` | MIT | `io.github.mapbox/mcp-server` | ok |
 | [Memory](https://github.com/modelcontextprotocol/servers/tree/HEAD/src/memory) | Keeps facts between chats as a graph of entities and relations. | npm `@modelcontextprotocol/server-memory` | custom license | `io.github.modelcontextprotocol/server-memory` | ok |
 | [Microsoft 365](https://github.com/Softeria/ms-365-mcp-server) | Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph. | npm `@softeria/ms-365-mcp-server` | MIT | `io.github.Softeria/ms-365-mcp-server` | ok |
@@ -66,7 +66,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Terraform](https://github.com/hashicorp/terraform-mcp-server) | Provider and module docs from the Terraform Registry, and HCP Terraform workspaces. | Docker image `docker.io/hashicorp/terraform-mcp-server` | MPL-2.0 | `io.github.hashicorp/terraform-mcp-server` | ok |
 | [Time](https://github.com/modelcontextprotocol/servers/tree/HEAD/src/time) | Gives the current time and converts between time zones. | PyPI `mcp-server-time` | custom license | `io.github.modelcontextprotocol/server-time` | ok |
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
-| [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` |  | `com.mambabuilt/mcp-uk-companies-house-lookup` | unchecked |
+| [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` | MIT | `com.mambabuilt/mcp-uk-companies-house-lookup` | ok |
 
 ## Not in the registry (30)
 

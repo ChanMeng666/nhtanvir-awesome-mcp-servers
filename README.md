@@ -13,7 +13,7 @@ A Model Context Protocol (MCP) server gives an AI assistant tools, such as a dat
 
 A green PR is merged within 48 hours. No star, badge or backlink is needed. Hosted endpoint only? Use [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers).
 
-**89 servers**, 59 of them in the official MCP registry. Last checked on 2026-12-23.
+**89 servers**, 59 of them in the official MCP registry. Last checked on 2026-12-28.
 
 ## Contents
 
@@ -132,17 +132,17 @@ Search the web and turn pages into text.
 
 Issues, documents, mail, calendars, chat and tasks.
 
-- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) - Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. npm `agentschat-mcp`, TypeScript, official, in the MCP registry.
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) - Shared WebSocket chat rooms and MCP tools connecting Claude Code, Codex, Gemini CLI, and Cursor. npm `agentschat-mcp`, Apache-2.0, TypeScript, official, in the MCP registry.
 - [Airtable](https://github.com/domdomegg/airtable-mcp-server) - Reads and writes Airtable bases, tables and records. npm `airtable-mcp-server`, MIT, TypeScript, in the MCP registry.
 - [Atlassian](https://github.com/sooperset/mcp-atlassian) - Jira and Confluence, on Cloud and on your own server. PyPI `mcp-atlassian`, MIT, Python.
 - [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp) - Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat. PyPI `workspace-mcp`, MIT, Python, in the MCP registry.
 - [LINE](https://github.com/line/line-bot-mcp-server) - Sends messages from a LINE Official Account and reads user profiles. npm `@line/line-bot-mcp-server`, Apache-2.0, TypeScript, official.
-- [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) - Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. npm `@mambalabsdev/mcp-gtm-suite`, TypeScript, in the MCP registry.
+- [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) - Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. npm `@mambalabsdev/mcp-gtm-suite`, MIT, TypeScript, in the MCP registry.
 - [Microsoft 365](https://github.com/Softeria/ms-365-mcp-server) - Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph. npm `@softeria/ms-365-mcp-server`, MIT, TypeScript, in the MCP registry.
 - [Notion](https://github.com/makenotion/notion-mcp-server) - Pages, databases and comments through the Notion API. npm `@notionhq/notion-mcp-server`, MIT, TypeScript, official.
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Channel history, threads and search in Slack without a workspace app. npm `slack-mcp-server`, MIT, Go.
 - [Todoist](https://github.com/todoist/todoist-mcp) - Tasks, projects and sections in Todoist. npm `@doist/todoist-mcp`, MIT, TypeScript, official, in the MCP registry.
-- [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) - Looks up UK companies, officers, and filings from the public Companies House register. npm `@mambalabsdev/mcp-uk-companies-house-lookup`, TypeScript, in the MCP registry.
+- [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) - Looks up UK companies, officers, and filings from the public Companies House register. npm `@mambalabsdev/mcp-uk-companies-house-lookup`, MIT, TypeScript, in the MCP registry.
 
 ## Files, Notes and Research
 
@@ -171,7 +171,7 @@ Design files, 3D editors, game engines and charts.
 
 Everything that has no section of its own yet.
 
-- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. Install from source, JavaScript, official, in the MCP registry.
+- [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Looks up settled KOSPI, KOSDAQ and KONEX stock prices, DART filing receipt times, post-filing price paths and earnings. Install from source, MIT, JavaScript, official, in the MCP registry.
 - [Google Analytics](https://github.com/googleanalytics/google-analytics-mcp) - Reports and account settings from Google Analytics. PyPI `analytics-mcp`, Apache-2.0, Python, official.
 - [Home Assistant](https://github.com/homeassistant-ai/ha-mcp) - Controls devices and writes automations in Home Assistant. PyPI `ha-mcp`, MIT, Python, in the MCP registry.
 - [Mapbox](https://github.com/mapbox/mcp-server) - Geocoding, place search, directions and travel-time areas from Mapbox. npm `@mapbox/mcp-server`, MIT, TypeScript, official, in the MCP registry.
