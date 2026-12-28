@@ -1,0 +1,11 @@
+name = "UK Companies House Lookup"
+repo = "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup"
+registry_type = "npm"
+package = "@mambalabsdev/mcp-uk-companies-house-lookup"
+transport = "stdio"
+registry_name = "com.mambabuilt/mcp-uk-companies-house-lookup"
+language = "typescript"
+category = "work"
+official = false
+blurb = "Looks up UK companies, officers, and filings from the public Companies House register."
+maintainer = false
