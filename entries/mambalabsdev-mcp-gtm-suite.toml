@@ -1,0 +1,11 @@
+name = "Mamba Labs GTM Suite"
+repo = "https://github.com/mambalabsdev/mcp-gtm-suite"
+registry_type = "npm"
+package = "@mambalabsdev/mcp-gtm-suite"
+transport = "stdio"
+registry_name = "com.mambabuilt/mcp-gtm-suite"
+language = "typescript"
+category = "work"
+official = false
+blurb = "Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors."
+maintainer = false
