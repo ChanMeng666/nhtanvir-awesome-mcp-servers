@@ -1,0 +1,11 @@
+name = "Apidly"
+repo = "https://github.com/apidly-ltd/apidly-mcp"
+registry_type = "none"
+package = ""
+transport = "stdio"
+registry_name = ""
+language = "javascript"
+category = "cloud"
+official = true
+blurb = "Lists, prices, launches and stops GPU servers; read-only unless --allow-writes is set."
+maintainer = false
