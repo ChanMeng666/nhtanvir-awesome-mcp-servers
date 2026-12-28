@@ -16,3 +16,4 @@ Issues, documents, mail, calendars, chat and tasks.
 | [Notion](https://github.com/makenotion/notion-mcp-server) | Pages, databases and comments through the Notion API. | npm `@notionhq/notion-mcp-server` | MIT |  | ok |
 | [Slack](https://github.com/korotovsky/slack-mcp-server) | Channel history, threads and search in Slack without a workspace app. | npm `slack-mcp-server` | MIT |  | ok |
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
+| [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` |  | `com.mambabuilt/mcp-uk-companies-house-lookup` | unchecked |

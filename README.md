@@ -13,7 +13,7 @@ A Model Context Protocol (MCP) server gives an AI assistant tools, such as a dat
 
 A green PR is merged within 48 hours. No star, badge or backlink is needed. Hosted endpoint only? Use [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers).
 
-**88 servers**, 58 of them in the official MCP registry. Last checked on 2026-12-23.
+**89 servers**, 59 of them in the official MCP registry. Last checked on 2026-12-23.
 
 ## Contents
 
@@ -142,6 +142,7 @@ Issues, documents, mail, calendars, chat and tasks.
 - [Notion](https://github.com/makenotion/notion-mcp-server) - Pages, databases and comments through the Notion API. npm `@notionhq/notion-mcp-server`, MIT, TypeScript, official.
 - [Slack](https://github.com/korotovsky/slack-mcp-server) - Channel history, threads and search in Slack without a workspace app. npm `slack-mcp-server`, MIT, Go.
 - [Todoist](https://github.com/todoist/todoist-mcp) - Tasks, projects and sections in Todoist. npm `@doist/todoist-mcp`, MIT, TypeScript, official, in the MCP registry.
+- [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) - Looks up UK companies, officers, and filings from the public Companies House register. npm `@mambalabsdev/mcp-uk-companies-house-lookup`, TypeScript, in the MCP registry.
 
 ## Files, Notes and Research
 

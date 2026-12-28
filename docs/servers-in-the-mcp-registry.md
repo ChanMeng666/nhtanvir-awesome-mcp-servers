@@ -4,7 +4,7 @@
 
 The registry at `registry.modelcontextprotocol.io` is run by the Model Context Protocol project. A name there is tied to a GitHub account or a domain, and an npm or PyPI package must carry the same name, so a record shows who published the server. It is not a review of the code. The registry is still a preview.
 
-## In the registry (58)
+## In the registry (59)
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
@@ -66,6 +66,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Terraform](https://github.com/hashicorp/terraform-mcp-server) | Provider and module docs from the Terraform Registry, and HCP Terraform workspaces. | Docker image `docker.io/hashicorp/terraform-mcp-server` | MPL-2.0 | `io.github.hashicorp/terraform-mcp-server` | ok |
 | [Time](https://github.com/modelcontextprotocol/servers/tree/HEAD/src/time) | Gives the current time and converts between time zones. | PyPI `mcp-server-time` | custom license | `io.github.modelcontextprotocol/server-time` | ok |
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
+| [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` |  | `com.mambabuilt/mcp-uk-companies-house-lookup` | unchecked |
 
 ## Not in the registry (30)
 

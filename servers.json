@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 88,
+  "count": 89,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -1721,6 +1721,26 @@
       "pushed_at": "2026-12-22T11:38:57Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "mambalabsdev-mcp-uk-companies-house-lookup",
+      "url": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup",
+      "name": "UK Companies House Lookup",
+      "repo": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup",
+      "registry_type": "npm",
+      "package": "@mambalabsdev/mcp-uk-companies-house-lookup",
+      "transport": "stdio",
+      "registry_name": "com.mambabuilt/mcp-uk-companies-house-lookup",
+      "language": "typescript",
+      "category": "work",
+      "official": false,
+      "blurb": "Looks up UK companies, officers, and filings from the public Companies House register.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "coplaydev-unity-mcp",
