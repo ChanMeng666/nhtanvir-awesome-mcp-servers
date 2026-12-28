@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-23",
-  "count": 87,
+  "count": 88,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -981,6 +981,26 @@
       "pushed_at": "2026-07-13T14:19:15Z",
       "in_registry": false,
       "health": "ok"
+    },
+    {
+      "slug": "mambalabsdev-mcp-gtm-suite",
+      "url": "https://github.com/mambalabsdev/mcp-gtm-suite",
+      "name": "Mamba Labs GTM Suite",
+      "repo": "https://github.com/mambalabsdev/mcp-gtm-suite",
+      "registry_type": "npm",
+      "package": "@mambalabsdev/mcp-gtm-suite",
+      "transport": "stdio",
+      "registry_name": "com.mambabuilt/mcp-gtm-suite",
+      "language": "typescript",
+      "category": "work",
+      "official": false,
+      "blurb": "Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "mapbox-mcp-server",

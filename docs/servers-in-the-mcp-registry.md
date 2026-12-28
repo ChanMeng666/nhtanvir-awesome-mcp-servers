@@ -4,7 +4,7 @@
 
 The registry at `registry.modelcontextprotocol.io` is run by the Model Context Protocol project. A name there is tied to a GitHub account or a domain, and an npm or PyPI package must carry the same name, so a record shows who published the server. It is not a review of the code. The registry is still a preview.
 
-## In the registry (57)
+## In the registry (58)
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
@@ -40,6 +40,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [InfluxDB 3](https://github.com/influxdata/influxdb3_mcp_server) | Queries, writes and manages InfluxDB 3 databases. | npm `@influxdata/influxdb3-mcp-server` | custom license | `io.github.influxdata/influxdb3-mcp-server` | ok |
 | [Kubernetes and OpenShift](https://github.com/containers/kubernetes-mcp-server) | Talks to the cluster API directly, without kubectl, for Kubernetes and OpenShift. | npm `kubernetes-mcp-server` | Apache-2.0 | `io.github.containers/kubernetes-mcp-server` | ok |
 | [Last9](https://github.com/last9/last9-mcp-server) | Logs, metrics, traces and alerts from Last9. | npm `@last9/mcp-server` | Apache-2.0 | `io.github.last9/last9-mcp-server` | ok |
+| [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) | Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. | npm `@mambalabsdev/mcp-gtm-suite` |  | `com.mambabuilt/mcp-gtm-suite` | unchecked |
 | [Mapbox](https://github.com/mapbox/mcp-server) | Geocoding, place search, directions and travel-time areas from Mapbox. | npm `@mapbox/mcp-server` | MIT | `io.github.mapbox/mcp-server` | ok |
 | [Memory](https://github.com/modelcontextprotocol/servers/tree/HEAD/src/memory) | Keeps facts between chats as a graph of entities and relations. | npm `@modelcontextprotocol/server-memory` | custom license | `io.github.modelcontextprotocol/server-memory` | ok |
 | [Microsoft 365](https://github.com/Softeria/ms-365-mcp-server) | Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph. | npm `@softeria/ms-365-mcp-server` | MIT | `io.github.Softeria/ms-365-mcp-server` | ok |

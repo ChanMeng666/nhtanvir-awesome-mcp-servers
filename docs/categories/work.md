@@ -11,6 +11,7 @@ Issues, documents, mail, calendars, chat and tasks.
 | [Atlassian](https://github.com/sooperset/mcp-atlassian) | Jira and Confluence, on Cloud and on your own server. | PyPI `mcp-atlassian` | MIT |  | ok |
 | [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp) | Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat. | PyPI `workspace-mcp` | MIT | `io.github.taylorwilsdon/workspace-mcp` | ok |
 | [LINE](https://github.com/line/line-bot-mcp-server) | Sends messages from a LINE Official Account and reads user profiles. | npm `@line/line-bot-mcp-server` | Apache-2.0 |  | ok |
+| [Mamba Labs GTM Suite](https://github.com/mambalabsdev/mcp-gtm-suite) | Company research for sales teams: identity, firmographics, hiring, tech stack, funding, and ICP fit, through Apify actors. | npm `@mambalabsdev/mcp-gtm-suite` |  | `com.mambabuilt/mcp-gtm-suite` | unchecked |
 | [Microsoft 365](https://github.com/Softeria/ms-365-mcp-server) | Outlook, Calendar, OneDrive, Excel, Teams and To Do through Microsoft Graph. | npm `@softeria/ms-365-mcp-server` | MIT | `io.github.Softeria/ms-365-mcp-server` | ok |
 | [Notion](https://github.com/makenotion/notion-mcp-server) | Pages, databases and comments through the Notion API. | npm `@notionhq/notion-mcp-server` | MIT |  | ok |
 | [Slack](https://github.com/korotovsky/slack-mcp-server) | Channel history, threads and search in Slack without a workspace app. | npm `slack-mcp-server` | MIT |  | ok |
