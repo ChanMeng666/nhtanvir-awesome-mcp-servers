@@ -1,0 +1,11 @@
+name = "Incident Postmortem MCP"
+repo = "https://github.com/R7lab/incident-postmortem-mcp"
+registry_type = "oci"
+package = "ghcr.io/r7lab/incident-postmortem-mcp"
+transport = "stdio"
+registry_name = "io.github.R7lab/incident-postmortem-mcp"
+language = "python"
+category = "observability"
+official = false
+blurb = "Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis."
+maintainer = false
