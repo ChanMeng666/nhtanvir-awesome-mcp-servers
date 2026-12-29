@@ -4,7 +4,7 @@
 
 The registry at `registry.modelcontextprotocol.io` is run by the Model Context Protocol project. A name there is tied to a GitHub account or a domain, and an npm or PyPI package must carry the same name, so a record shows who published the server. It is not a review of the code. The registry is still a preview.
 
-## In the registry (59)
+## In the registry (60)
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
@@ -37,6 +37,7 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [GitHub](https://github.com/github/github-mcp-server) | Repositories, issues, pull requests, Actions and code security on GitHub. | Docker image `ghcr.io/github/github-mcp-server` | MIT | `io.github.github/github-mcp-server` | ok |
 | [Google Workspace](https://github.com/taylorwilsdon/google_workspace_mcp) | Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks and Chat. | PyPI `workspace-mcp` | MIT | `io.github.taylorwilsdon/workspace-mcp` | ok |
 | [Home Assistant](https://github.com/homeassistant-ai/ha-mcp) | Controls devices and writes automations in Home Assistant. | PyPI `ha-mcp` | MIT | `io.github.homeassistant-ai/ha-mcp` | ok |
+| [Incident Postmortem MCP](https://github.com/R7lab/incident-postmortem-mcp) | Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis. | Docker image `ghcr.io/r7lab/incident-postmortem-mcp` |  | `io.github.R7lab/incident-postmortem-mcp` | unchecked |
 | [InfluxDB 3](https://github.com/influxdata/influxdb3_mcp_server) | Queries, writes and manages InfluxDB 3 databases. | npm `@influxdata/influxdb3-mcp-server` | custom license | `io.github.influxdata/influxdb3-mcp-server` | ok |
 | [Kubernetes and OpenShift](https://github.com/containers/kubernetes-mcp-server) | Talks to the cluster API directly, without kubectl, for Kubernetes and OpenShift. | npm `kubernetes-mcp-server` | Apache-2.0 | `io.github.containers/kubernetes-mcp-server` | ok |
 | [Last9](https://github.com/last9/last9-mcp-server) | Logs, metrics, traces and alerts from Last9. | npm `@last9/mcp-server` | Apache-2.0 | `io.github.last9/last9-mcp-server` | ok |
@@ -68,13 +69,14 @@ The registry at `registry.modelcontextprotocol.io` is run by the Model Context P
 | [Todoist](https://github.com/todoist/todoist-mcp) | Tasks, projects and sections in Todoist. | npm `@doist/todoist-mcp` | MIT | `net.todoist/mcp` | ok |
 | [UK Companies House Lookup](https://github.com/mambalabsdev/mcp-uk-companies-house-lookup) | Looks up UK companies, officers, and filings from the public Companies House register. | npm `@mambalabsdev/mcp-uk-companies-house-lookup` | MIT | `com.mambabuilt/mcp-uk-companies-house-lookup` | ok |
 
-## Not in the registry (30)
+## Not in the registry (31)
 
 Many good servers are missing because nobody has published a record for them yet.
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
 | [Angular CLI](https://github.com/angular/angular-cli/tree/HEAD/packages/angular/cli) | Angular guidance, docs search and code migration through the ng command. | npm `@angular/cli` | MIT |  | ok |
+| [Apidly](https://github.com/apidly-ltd/apidly-mcp) | Lists, prices, launches and stops GPU servers; read-only unless --allow-writes is set. | Install from source |  |  | unchecked |
 | [Atlassian](https://github.com/sooperset/mcp-atlassian) | Jira and Confluence, on Cloud and on your own server. | PyPI `mcp-atlassian` | MIT |  | ok |
 | [AWS API](https://github.com/awslabs/mcp/tree/HEAD/src/aws-api-mcp-server) | Suggests and runs AWS CLI commands with your credentials. | PyPI `awslabs.aws-api-mcp-server` | Apache-2.0 |  | ok |
 | [AWS Documentation](https://github.com/awslabs/mcp/tree/HEAD/src/aws-documentation-mcp-server) | Searches and reads the AWS documentation. | PyPI `awslabs.aws-documentation-mcp-server` | Apache-2.0 |  | ok |

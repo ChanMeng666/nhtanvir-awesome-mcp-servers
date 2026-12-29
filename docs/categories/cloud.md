@@ -6,6 +6,7 @@ Cloud accounts, clusters and infrastructure code.
 
 | Server | What it does | Package | License | MCP registry name | Health |
 | --- | --- | --- | --- | --- | --- |
+| [Apidly](https://github.com/apidly-ltd/apidly-mcp) | Lists, prices, launches and stops GPU servers; read-only unless --allow-writes is set. | Install from source |  |  | unchecked |
 | [AWS API](https://github.com/awslabs/mcp/tree/HEAD/src/aws-api-mcp-server) | Suggests and runs AWS CLI commands with your credentials. | PyPI `awslabs.aws-api-mcp-server` | Apache-2.0 |  | ok |
 | [AWS Documentation](https://github.com/awslabs/mcp/tree/HEAD/src/aws-documentation-mcp-server) | Searches and reads the AWS documentation. | PyPI `awslabs.aws-documentation-mcp-server` | Apache-2.0 |  | ok |
 | [Azure](https://github.com/microsoft/mcp/tree/HEAD/servers/Azure.Mcp.Server) | Storage, databases, monitoring and other Azure services. | npm `@azure/mcp` | MIT | `com.microsoft/azure` | ok |

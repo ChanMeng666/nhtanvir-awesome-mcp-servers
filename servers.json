@@ -1,6 +1,6 @@
 {
   "checked": "2026-12-28",
-  "count": 89,
+  "count": 91,
   "servers": [
     {
       "slug": "swswordholy-tech-agentschat",
@@ -101,6 +101,26 @@
       "pushed_at": "2026-12-25T08:22:09Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "apidly-ltd-apidly-mcp",
+      "url": "https://github.com/apidly-ltd/apidly-mcp",
+      "name": "Apidly",
+      "repo": "https://github.com/apidly-ltd/apidly-mcp",
+      "registry_type": "none",
+      "package": "",
+      "transport": "stdio",
+      "registry_name": "",
+      "language": "javascript",
+      "category": "cloud",
+      "official": true,
+      "blurb": "Lists, prices, launches and stops GPU servers; read-only unless --allow-writes is set.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": false,
+      "health": "unchecked"
     },
     {
       "slug": "apify-apify-mcp-server",
@@ -841,6 +861,26 @@
       "pushed_at": "2026-12-28T15:37:15Z",
       "in_registry": true,
       "health": "ok"
+    },
+    {
+      "slug": "r7lab-incident-postmortem-mcp",
+      "url": "https://github.com/R7lab/incident-postmortem-mcp",
+      "name": "Incident Postmortem MCP",
+      "repo": "https://github.com/R7lab/incident-postmortem-mcp",
+      "registry_type": "oci",
+      "package": "ghcr.io/r7lab/incident-postmortem-mcp",
+      "transport": "stdio",
+      "registry_name": "io.github.R7lab/incident-postmortem-mcp",
+      "language": "python",
+      "category": "observability",
+      "official": false,
+      "blurb": "Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis.",
+      "path": null,
+      "maintainer": false,
+      "license": null,
+      "pushed_at": null,
+      "in_registry": true,
+      "health": "unchecked"
     },
     {
       "slug": "influxdata-influxdb3-mcp-server",

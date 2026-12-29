@@ -13,7 +13,7 @@ A Model Context Protocol (MCP) server gives an AI assistant tools, such as a dat
 
 A green PR is merged within 48 hours. No star, badge or backlink is needed. Hosted endpoint only? Use [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers).
 
-**89 servers**, 59 of them in the official MCP registry. Last checked on 2026-12-28.
+**91 servers**, 60 of them in the official MCP registry. Last checked on 2026-12-28.
 
 ## Contents
 
@@ -94,6 +94,7 @@ Read schemas and run queries. Give the server a read-only account when you can.
 
 Cloud accounts, clusters and infrastructure code.
 
+- [Apidly](https://github.com/apidly-ltd/apidly-mcp) - Lists, prices, launches and stops GPU servers; read-only unless --allow-writes is set. Install from source, JavaScript, official.
 - [AWS API](https://github.com/awslabs/mcp/tree/HEAD/src/aws-api-mcp-server) - Suggests and runs AWS CLI commands with your credentials. PyPI `awslabs.aws-api-mcp-server`, Apache-2.0, Python, official.
 - [AWS Documentation](https://github.com/awslabs/mcp/tree/HEAD/src/aws-documentation-mcp-server) - Searches and reads the AWS documentation. PyPI `awslabs.aws-documentation-mcp-server`, Apache-2.0, Python, official.
 - [Azure](https://github.com/microsoft/mcp/tree/HEAD/servers/Azure.Mcp.Server) - Storage, databases, monitoring and other Azure services. npm `@azure/mcp`, MIT, C#, official, in the MCP registry.
@@ -108,6 +109,7 @@ Cloud accounts, clusters and infrastructure code.
 Errors, logs, metrics and traces, for apps and for agents.
 
 - [Grafana](https://github.com/grafana/mcp-grafana) - Dashboards, data sources, alerts and incidents in Grafana. PyPI `mcp-grafana`, Apache-2.0, Go, official.
+- [Incident Postmortem MCP](https://github.com/R7lab/incident-postmortem-mcp) - Zero-dependency MIT MCP server for offline incident postmortem drafting, log forensics, and SLO burn-rate analysis. Docker image `ghcr.io/r7lab/incident-postmortem-mcp`, Python, in the MCP registry.
 - [Last9](https://github.com/last9/last9-mcp-server) - Logs, metrics, traces and alerts from Last9. npm `@last9/mcp-server`, Apache-2.0, Go, official, in the MCP registry.
 - [Logfire](https://github.com/pydantic/logfire-mcp) - Exceptions and trace queries from Pydantic Logfire. PyPI `logfire-mcp`, MIT, Python, official.
 - [Opik](https://github.com/comet-ml/opik-mcp) - Traces, experiments, datasets and prompts from Opik. PyPI `opik-mcp`, Apache-2.0, Python, official, in the MCP registry.
